@@ -1,0 +1,1 @@
+{"message_id":321,"date":1798313141,"schedule":[{"day":"today","intervals":[{"begin":"00:00","end":"24:00","power":true}]},{"day":"tomorrow","intervals":[{"begin":"00:00","end":"24:00","power":true}]}],"previousSchedule":[{"day":"today","intervals":[{"begin":"00:00","end":"24:00","power":true}]}]}
